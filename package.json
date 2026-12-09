@@ -1,0 +1,9 @@
+{
+  "name": "resq-swarm-india",
+  "version": "3.0.0",
+  "description": "All-India multi-agent emergency response and supply coordination demo",
+  "main": "server.js",
+  "scripts": {"start": "node server.js", "dev": "node --watch server.js"},
+  "dependencies": {"express": "^4.21.2"},
+  "engines": {"node": ">=18"}
+}
